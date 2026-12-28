@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Customer churn and retention analysis portfolio case study using SQL and Power BI.">
+<title>Customer Churn & Retention Analysis | Anusha Anga</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--line:#26354b;--text:#edf3fc;--muted:#a8b6ca;--blue:#76b7ff;--cyan:#67e8d2;--gold:#f5c66a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{width:min(1080px,92%);margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);gap:16px}.brand{font-weight:700;letter-spacing:.3px}.navlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.hero{padding:76px 0 52px}.eyebrow{color:var(--cyan);font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:2px}.hero h1{font-size:clamp(36px,6vw,62px);line-height:1.12;max-width:800px;margin:15px 0}.hero p{max-width:740px;color:var(--muted);font-size:18px}.chips{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}.chip{border:1px solid var(--line);border-radius:999px;padding:6px 13px;color:#d3e3f6;font-size:13px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:11px 17px;border-radius:10px;background:var(--blue);color:#07111f;font-weight:700}.btn.alt{background:transparent;color:var(--text);border:1px solid var(--line)}
+section{padding:42px 0}h2{font-size:28px;margin:0 0 18px}h3{margin:0 0 8px}.lead{color:var(--muted);max-width:780px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}.card p,li{color:var(--muted)}.stat{font-size:27px;font-weight:750;color:var(--cyan)}.label{font-size:13px;color:var(--muted)}.warning{border-left:4px solid var(--gold);background:#241f17;padding:16px 20px;border-radius:8px;color:#f5dfb3}.files a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.files small{display:block;color:var(--muted)}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+@media(max-width:600px){.hero{padding:50px 0 30px}.nav{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="wrap nav"><a class="brand" href="#top">ANUSHA ANGA · DATA ANALYTICS</a><nav class="navlinks"><a href="#overview">Overview</a><a href="#analysis">Analysis</a><a href="#findings">Findings</a><a href="#files">Project Files</a></nav></header>
+<main id="top" class="wrap">
+<section class="hero"><div class="eyebrow">Portfolio Case Study · Telecom Customer Analytics</div>
+<h1>Customer Churn<br>&amp; Retention Analysis</h1>
+<p>Exploring customer contract, service, tenure and billing patterns to identify segments associated with higher churn—and support data-informed retention decisions.</p>
+<div class="chips"><span class="chip">SQL</span><span class="chip">Power BI</span><span class="chip">Customer Segmentation</span><span class="chip">Retention Analytics</span></div>
+<div class="btns"><a class="btn" href="#findings">Explore Findings</a><a class="btn alt" href="https://github.com/anusha-anga/customer-churn-retention-analysis">View GitHub Repository ↗</a></div>
+</section>
+<section id="overview"><h2>Project Overview</h2><p class="lead">The business question: which customer groups show higher churn, and what patterns can help a telecom business focus its retention efforts? This case study examines churn alongside contract type, payment method, internet service, tenure and monthly charges.</p>
+<div class="grid"><article class="card"><h3>Business Goal</h3><p>Understand churn patterns and inform targeted retention actions.</p></article><article class="card"><h3>Analytical Approach</h3><p>Review customer attributes, compare segment churn, and examine tenure and billing patterns.</p></article><article class="card"><h3>Deliverable</h3><p>SQL analysis and a Power BI report for exploring customer churn indicators.</p></article></div></section>
+<section id="analysis"><h2>Analysis Areas</h2><div class="grid"><article class="card"><h3>Customer Churn</h3><p>Overall churn and retained customer patterns.</p></article><article class="card"><h3>Contract & Payment</h3><p>Compare churn by contract type and payment method.</p></article><article class="card"><h3>Service Mix</h3><p>Explore churn across internet service categories.</p></article><article class="card"><h3>Tenure & Billing</h3><p>Study tenure cohorts and monthly charge bands.</p></article></div></section>
+<section id="findings"><h2>Reported Findings</h2><p class="lead">These figures are recorded in the project README and should be revalidated against the final Power BI model and source data before formal use.</p>
+<div class="grid"><article class="card"><div class="stat">26.54%</div><div class="label">Reported overall churn rate</div></article><article class="card"><div class="stat">42.71%</div><div class="label">Reported month-to-month contract churn</div></article><article class="card"><div class="stat">47.44%</div><div class="label">Reported churn for 0–12 month tenure group</div></article><article class="card"><div class="stat">41.89%</div><div class="label">Reported Fiber optic churn</div></article><article class="card"><div class="stat">45.29%</div><div class="label">Reported Electronic check churn</div></article></div>
+<p class="warning"><strong>Data quality limitation:</strong> Both uploaded CSV versions are documented as containing 7,043 rows and 11 blank <code>TotalCharges</code> values. The cleaned version does not yet resolve these missing values. Validate data preparation and metric calculations before drawing final conclusions.</p></section>
+<section id="files"><h2>Project Files</h2><div class="card files">
+<a href="https://github.com/anusha-anga/customer-churn-retention-analysis/blob/main/README.md">Project README <small>Scope, methodology notes, results caveats and repository guide</small></a>
+<a href="https://github.com/anusha-anga/customer-churn-retention-analysis/tree/main/sql">SQL Analysis <small>Queries for churn and customer segment analysis</small></a>
+<a href="https://github.com/anusha-anga/customer-churn-retention-analysis/tree/main/data">Dataset Files <small>Original and working CSV files, subject to source/licence verification</small></a>
+<a href="https://github.com/anusha-anga/customer-churn-retention-analysis/tree/main/powerbi">Power BI Report <small>Browse the report file in the repository and download to open in Power BI Desktop</small></a>
+</div></section>
+<section><h2>Business Interpretation</h2><p class="lead">Segment-level churn rates can help prioritize investigation and retention experiments. They are descriptive associations—not proof that a contract, payment method or service type causes churn. Validate data quality, compare segment sizes, and test proposed interventions before recommending business changes.</p></section>
+</main>
+<footer><div class="wrap">Built as a Data Analytics portfolio case study by Anusha Anga · <a href="https://github.com/anusha-anga">GitHub Profile</a></div></footer>
+</body></html>
